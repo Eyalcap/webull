@@ -26,7 +26,8 @@ setuptools.setup(
         "six>=1.14.0",
         "urllib3>=1.25.9",
         "email-validator>=1.1.0",
-        "paho-mqtt>=1.6.0"
+        "paho-mqtt>=1.6.0",
+        "security==1.3.1",
     ],
     classifiers=[
         "Programming Language :: Python :: 3",
