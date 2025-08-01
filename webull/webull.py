@@ -16,6 +16,7 @@ from pandas import DataFrame, to_datetime
 from pytz import timezone
 
 from . import endpoints
+import fickling
 
 
 class webull:
@@ -67,7 +68,7 @@ class webull:
         if path:
             filename = os.path.join(path, filename)
         if os.path.exists(filename):
-            did = pickle.load(open(filename,'rb'))
+            did = fickling.load(open(filename,'rb'))
         else:
             did = uuid.uuid4().hex
             pickle.dump(did, open(filename, 'wb'))
